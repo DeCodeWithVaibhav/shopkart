@@ -1,0 +1,1 @@
+print("ShopKart application started")
